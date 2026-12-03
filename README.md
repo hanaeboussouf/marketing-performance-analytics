@@ -4,7 +4,7 @@
 ### Cross-Channel Marketing Intelligence & Strategic Budget Optimisation
 
 ## Interactive Dashboard
-![Marketing Performance Dashboard](marketing_dashboard.png)
+[![Marketing Performance Dashboard](marketing_dashboard.png)](https://datastudio.google.com/reporting/16a802c9-b99a-471b-9094-df8c18e1631e)
 [View the Interactive Marketing Performance Dashboard](https://datastudio.google.com/reporting/16a802c9-b99a-471b-9094-df8c18e1631e)
 
 ## Project Overview
